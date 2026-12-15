@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ぽんぽんの実験室 アップロードツール</title>
+<style>
+body{max-width:720px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.8;color:#14304a;background:#fffdf8}
+h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2em}a{color:#1d63b8}
+</style>
+</head>
+<body>
+<h1>ぽんぽんの実験室 アップロードツール</h1>
+<p>YouTube チャンネル「ぽんぽんの実験室」の運営者が、<strong>自分のチャンネルに自分の動画をアップロードする</strong>ための個人用ツールです。一般の方向けのサービスではなく、運営者本人だけが使います。</p>
+
+<h2>このツールでできること</h2>
+<ul>
+<li>運営者のパソコンから、運営者のチャンネルに動画をアップロードする</li>
+<li>題名、説明、タグ、サムネイルを設定し、公開の日時を予約する（公開は、運営者が内容を確認して承認したあとにだけ行います）</li>
+<li>接続しているチャンネルの名前と、アップロードした動画の状態を確認する</li>
+</ul>
+<p>このツールは YouTube API Services を使います。利用する人は、<a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>に拘束されることと、<a href="privacy.html">プライバシーポリシー</a>に同意したうえで使います。</p>
+
+<h2>求める権限と理由</h2>
+<ul>
+<li>YouTube アカウントの情報の読み取り（youtube.readonly）：接続先のチャンネルと、アップロードした動画の状態を確認するため</li>
+<li>動画のアップロード（youtube.upload）：動画を上げて、題名やサムネイル、公開の日時を設定するため</li>
+<li>YouTube アカウントの管理（youtube.force-ssl）：このツールで上げた動画の、公開予約の日時の変更と、予約中の動画の削除のため</li>
+</ul>
+
+<h2>情報の取り扱い</h2>
+<p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。あわせて <a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>も適用されます。</p>
+
+<h2>About (English)</h2>
+<p>A personal tool used only by the operator of the YouTube channel “ぽんぽんの実験室” to upload, publish or schedule the operator’s own videos and check their status with YouTube API Services. It is not offered to the public. It requests only three scopes: youtube.readonly (to confirm the connected channel and the status of uploaded videos), youtube.upload (to upload videos and set their title, thumbnail and schedule) and youtube.force-ssl (to change the schedule of, or delete, videos uploaded by this tool). By using it, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and to the <a href="privacy.html">Privacy Policy</a>.</p>
+</body>
+</html>
